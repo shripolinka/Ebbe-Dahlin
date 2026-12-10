@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebbe Dahlin – Filosofen från Lilla Stockhult</title>
+  <style>
+    :root {
+      --ink: #202122;
+      --muted: #54595d;
+      --line: #a2a9b1;
+      --link: #0645ad;
+      --paper: #fff;
+      --soft: #f8f9fa;
+      --accent: #6b4c83;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #f6f6f6;
+      font: 16px/1.65 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--link); }
+    .topbar {
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      padding: 14px max(22px, calc((100% - 1120px)/2));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      font: 14px Arial, sans-serif;
+    }
+    .brand { font: bold 20px Georgia, serif; }
+    .brand span { color: var(--accent); }
+    .topnote { color: var(--muted); }
+    .layout {
+      max-width: 1120px;
+      margin: 28px auto;
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 285px;
+      gap: 34px;
+    }
+    main, aside {
+      background: var(--paper);
+      border: 1px solid #eaecf0;
+      padding: 30px;
+    }
+    h1 {
+      font: 400 34px/1.2 Georgia, serif;
+      margin: 0 0 8px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+    }
+    .subtitle { color: var(--muted); margin: 0 0 24px; }
+    .notice {
+      background: #f3eff7;
+      border-left: 4px solid var(--accent);
+      padding: 12px 15px;
+      font: 14px/1.5 Arial, sans-serif;
+      margin: 20px 0 24px;
+    }
+    h2 {
+      font: 400 24px Georgia, serif;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+      margin: 30px 0 12px;
+    }
+    p { margin: 10px 0 16px; }
+    .quote {
+      border-left: 3px solid var(--accent);
+      margin: 18px 0;
+      padding: 8px 18px;
+      color: #39313f;
+      font-style: italic;
+      background: #faf8fc;
+    }
+    aside { align-self: start; padding: 20px; }
+    .portrait {
+      height: 170px;
+      background:
+        radial-gradient(circle at 50% 30%, #e8d9c6 0 13%, transparent 13.5%),
+        radial-gradient(ellipse at 50% 47%, #80644f 0 19%, transparent 19.5%),
+        linear-gradient(135deg, #ded6e5, #b9a9c7);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: end center;
+      color: #fff;
+      font: 12px Arial, sans-serif;
+      padding-bottom: 8px;
+      text-shadow: 0 1px 3px #333;
+      margin-bottom: 14px;
+    }
+    .infobox-title {
+      text-align: center;
+      font: bold 18px Arial, sans-serif;
+      background: #eee8f3;
+      padding: 10px;
+      margin: -20px -20px 16px;
+    }
+    .facts { width: 100%; border-collapse: collapse; font: 14px/1.4 Arial, sans-serif; }
+    .facts th, .facts td { text-align: left; vertical-align: top; padding: 8px 5px; border-bottom: 1px solid #eaecf0; }
+    .facts th { width: 39%; color: var(--muted); }
+    .toc {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      padding: 14px 18px;
+      display: inline-block;
+      min-width: 245px;
+      font: 14px/1.8 Arial, sans-serif;
+    }
+    .toc strong { display: block; margin-bottom: 5px; }
+    .toc ol { margin: 0; padding-left: 22px; }
+    .works { padding-left: 22px; }
+    .footer {
+      max-width: 1120px;
+      margin: -10px auto 28px;
+      padding: 0 22px;
+      color: var(--muted);
+      font: 12px Arial, sans-serif;
+    }
+    @media (max-width: 780px) {
+      .layout { grid-template-columns: 1fr; margin-top: 14px; }
+      main, aside { padding: 20px; }
+      .topnote { display: none; }
+      h1 { font-size: 29px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Lilla Stockhults <span>kunskapsarkiv</span></div>
+    <div class="topnote">En fiktiv historisk uppslagsida</div>
+  </header>
+
+  <div class="layout">
+    <main>
+      <h1>Ebbe Dahlin</h1>
+      <p class="subtitle"><em>Filosofen från Lilla Stockhult (1508–1554)</em></p>
+
+      <div class="notice">
+        <strong>Fiktiv person:</strong> Ebbe Dahlin, hans liv, citat och verk på den här sidan är påhittade.
+        Sidan är skapad som ett humoristiskt historiskt rollspel och ska inte misstas för verklig historia.
+      </div>
+
+      <p><strong>Ebbe Dahlin</strong> (1508–1554) är i berättelsen en svensk filosof, författare och flätningsforskare från Lilla Stockhult. Han sägs ha ägnat sitt liv åt att fundera över hur trådar, människor och idéer kan vävas samman. Hans tankar kom att kallas <em>den dahlinska flätningsläran</em>.</p>
+
+      <nav class="toc" aria-label="Innehåll">
+        <strong>Innehåll</strong>
+        <ol>
+          <li><a href="#liv">Biografi</a></li>
+          <li><a href="#lara">Den dahlinska flätningsläran</a></li>
+          <li><a href="#forfattare">Författarskap</a></li>
+          <li><a href="#verk">Kända verk</a></li>
+          <li><a href="#citat">Citat</a></li>
+          <li><a href="#arv">Eftermäle</a></li>
+        </ol>
+      </nav>
+
+      <section id="liv">
+        <h2>Biografi</h2>
+        <p>Enligt den fiktiva berättelsen föddes Dahlin år 1508 i Lilla Stockhult. Redan som ung blev han fascinerad av flätor och av hur flera separata delar kunde bilda en starkare helhet. Han började skriva anteckningar om mönster, ordning och sammanhållning.</p>
+        <p>Med tiden utvecklade han ett eget filosofiskt språk där flätan blev en bild för relationer, gemenskap och livets många sammanhang. Han dog år 1554, 46 år gammal, i Lilla Stockhult.</p>
+      </section>
+
+      <section id="lara">
+        <h2>Den dahlinska flätningsläran</h2>
+        <p>Dahlin tillskrivs fyra centrala principer:</p>
+        <p><strong>Tretrådsprincipen.</strong> Tre trådar symboliserar kropp, själ och tanke. Tillsammans bildar de en helhet som ingen av dem kan skapa ensam.</p>
+        <p><strong>Den eviga flätan.</strong> En fläta blir aldrig bara en samling trådar; varje nytt steg bygger vidare på det föregående.</p>
+        <p><strong>Flätningens ordning.</strong> Varje tråd har sin plats. Ändras mönstret förändras också helheten.</p>
+        <p><strong>Den samhälleliga flätan.</strong> Ett samhälle liknas vid en fläta där varje person bidrar till helheten.</p>
+      </section>
+
+      <section id="forfattare">
+        <h2>Författarskap</h2>
+        <p>Förutom filosofiska anteckningar skrev Dahlin noveller och längre texter. Flätning återkom ofta som symbol för vänskap, kärlek, tålamod och mänskliga relationer. Hans stil beskrivs i berättelsen som högtidlig, gåtfull och ibland onödigt upptagen av trådar.</p>
+      </section>
+
+      <section id="verk">
+        <h2>Kända verk</h2>
+        <ul class="works">
+          <li><em>Flätningens stora mysterium</em> (1529)</li>
+          <li><em>Konsten att fläta utan slut</em> (1533)</li>
+          <li><em>Flätans sju hemligheter</em> (1538)</li>
+          <li><em>Den perfekta flätan</em> (1542)</li>
+          <li><em>Flätning och mänsklighet</em> (1549)</li>
+          <li><em>Den sista tråden</em> (1553)</li>
+        </ul>
+      </section>
+
+      <section id="citat">
+        <h2>Citat tillskrivna Dahlin</h2>
+        <div class="quote">”Utan flätan är tråden bara en tråd.”</div>
+        <div class="quote">”Tre trådar kan skapa något som ingen ensam tråd någonsin kan bli.”</div>
+        <div class="quote">”Kärleken är tråden, flätan är bandet – och Love är tydligen svårast att reda ut.”</div>
+        <div class="quote">”Även den starkaste fläta måste ibland få vila.”</div>
+      </section>
+
+      <section id="arv">
+        <h2>Eftermäle</h2>
+        <p>I den påhittade historieskrivningen blev Dahlin en säregen tänkare från Lilla Stockhult. Hans namn lever vidare genom uttrycket <em>dahlinsk filosofi</em>, som används för tanken att olikheter kan sammanföras till något större.</p>
+      </section>
+    </main>
+
+    <aside>
+      <div class="infobox-title">Ebbe Dahlin</div>
+      <div class="portrait">Illustrativ porträttsymbol – ej historisk bild</div>
+      <table class="facts">
+        <tr><th>Född</th><td>1508</td></tr>
+        <tr><th>Födelseort</th><td>Lilla Stockhult</td></tr>
+        <tr><th>Död</th><td>1554 (46 år)</td></tr>
+        <tr><th>Dödsort</th><td>Lilla Stockhult</td></tr>
+        <tr><th>Nationalitet</th><td>Svensk (i berättelsen)</td></tr>
+        <tr><th>Yrken</th><td>Filosof, författare, flätningsforskare</td></tr>
+        <tr><th>Känd för</th><td>Dahlinsk flätningslära</td></tr>
+        <tr><th>Verksam</th><td>1520–1554</td></tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    Denna webbplats är ett fiktivt och humoristiskt projekt. Ebbe Dahlin och all information om honom är påhittade.
+  </footer>
+</body>
+</html>
